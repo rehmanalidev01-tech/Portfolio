@@ -1,14 +1,11 @@
 import { motion } from "framer-motion";
 import {
-  Code,
   ShieldCheck,
   Zap,
   Sparkles,
   Layers,
   Terminal,
-  CheckCircle2,
   ExternalLink,
-  Laptop,
 } from "lucide-react";
 import { personalInfo } from "../data/Project";
 

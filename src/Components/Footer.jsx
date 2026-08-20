@@ -71,6 +71,16 @@ const Footer = () => {
               <Twitter className="w-4 h-4" />
             </a>
 
+            <a
+              href={personalInfo.socials.instagram}
+              target="_blank"
+              rel="noreferrer"
+              className="p-2.5 rounded-lg bg-[#080d1a] border border-cyan-500/20 text-slate-400 hover:text-cyan-300 hover:border-cyan-400 transition-all"
+              title="Instagram"
+            >
+              <Instagram className="w-4 h-4" />
+            </a>
+
             <button
               onClick={scrollToTop}
               className="p-2.5 rounded-lg bg-gradient-to-r from-cyan-500 to-blue-600 hover:from-cyan-400 hover:to-blue-500 text-white shadow-md shadow-cyan-500/20 transition-all cursor-pointer"

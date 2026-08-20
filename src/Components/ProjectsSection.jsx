@@ -2,7 +2,6 @@ import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import {
   ExternalLink,
-  Sparkles,
   FolderGit2,
   ArrowRight,
   TrendingUp,

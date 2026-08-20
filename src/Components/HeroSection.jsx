@@ -3,11 +3,8 @@ import { TypeAnimation } from "react-type-animation";
 import {
   ArrowRight,
   Send,
-  Sparkles,
-  Download,
   Code2,
   Database,
-  Layers,
   Zap,
   CheckCircle2,
 } from "lucide-react";
@@ -55,7 +52,7 @@ const HeroSection = () => {
             {/* Animated Dynamic Typing Title */}
             <div className="text-2xl sm:text-3xl lg:text-4xl font-bold text-slate-200 mb-6 flex flex-wrap items-center gap-2">
               <span className="text-slate-400 font-light">I build as a</span>
-              <span className="text-cyan-400 font-mono">
+              <span className="text-cyan-400 font-mono underline decoration-cyan-500/40 decoration-wavy underline-offset-8">
                 <TypeAnimation
                   sequence={[
                     "Full Stack Developer",
@@ -63,7 +60,8 @@ const HeroSection = () => {
                     "React.js Developer",
                     2500,
 
-                    
+                    "UI/UX  Specialist",
+                    2500,
                   ]}
                   wrapper="span"
                   speed={45}

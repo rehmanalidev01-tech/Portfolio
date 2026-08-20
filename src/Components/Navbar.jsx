@@ -1,8 +1,8 @@
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X, Sparkles, Send } from "lucide-react";
-import { Github, Linkedin } from "./Icons";
-import { Link, useLocation } from "react-router-dom";
+import { Github } from "./Icons";
+import { useLocation } from "react-router-dom";
 import { personalInfo } from "../data/Project";
 
 const navLinks = [
